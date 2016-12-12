@@ -1,4 +1,4 @@
-[ExifTool](http://www.sno.phy.queensu.ca/~phil/exiftool/), created by [Phil Harvey](http://www.sno.phy.queensu.ca/~phil/exiftool/), is a great exif data parser.  ExifTool quickly lists detailed exif data regarding a picture or video file.  There are a plethora of options for ExifTool which can be found by clicking on the links above.  The below command is a quick way to gather information which can eventually be redirected to stdout in your programming language of choice.  Add ExifTool to your PATH for ease of use!
+[ExifTool](http://www.sno.phy.queensu.ca/~phil/exiftool/), created by [Phil Harvey](http://www.sno.phy.queensu.ca/~phil/exiftool/), is a great exif data parser.  ExifTool quickly lists detailed exif data regarding a picture or video file.  There are a plethora of options for ExifTool which can be found by clicking on the links above.  The following commands quickly gather information which can eventually be redirected to stdout in your programming language of choice.  Add ExifTool to your PATH for ease of use!
 
 ##ExifTool Options
     -j    --> Use for JSON output instead of plain-text
