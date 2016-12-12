@@ -6,7 +6,7 @@ FFMpeg
 // Note that there are a lot of different ways/options to run video through ffmpeg.  The following commands
 // work well for what I need.  More thorough options and commands can be found directly from ffmpeg.
 
-[FFMpeg Options]  
+#FFMpeg Options 
     -i      --> input video  
     -c:v    --> choice of codec  
     -b:v    --> choice of bitrate  
