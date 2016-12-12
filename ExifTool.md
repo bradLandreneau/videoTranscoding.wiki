@@ -4,6 +4,8 @@
     -j    --> Use for JSON output instead of plain-text
 
 ##Using ExifTool
+ExifTool is simple to use.  In the command line, navigate to the directory that contains the video or picture you wish to gather data of and type the following:  
+
     exiftool inputFileName
 
 
