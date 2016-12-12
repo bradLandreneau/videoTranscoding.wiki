@@ -1,4 +1,4 @@
-For ease of use, add ffmpeg to your PATH! Note that there are a lot of different ways/options to run video through ffmpeg. The following commands work well for what I need.  More thorough options and commands can be found directly from ffmpeg.  
+For ease of use, add FFMpeg to your PATH! Note that there are a lot of different ways/options to run video through FFMpeg. The following commands work well for what I need.  More thorough options and commands can be found directly from FFMpeg.  
 
 #FFMpeg Options 
     -i      --> input video  
@@ -14,13 +14,13 @@ Make sure that the fontfile is in the directory that you are running ffmpeg from
 Fontfile in different directory ex: fontfile=path/to/your/font: timeco....
     ffmpeg -i inputFileName -c:v h264_qsv -b:v 4000k -vf drawtext="fontfile=arial.ttf: timecode='11\:11\:09\:00': rate=29.97: text='HUB TS\:': fontsize=72:fontcolor='white':x=100: y=50: box=1: boxcolor=0x000000AA" outputFileName
 
-[Convert .mp4 to .ts]
+#Convert .mp4 to .ts
 // This results in a lossless conversion. note that the file size will be larger than the .mp4 format
      `ffmpeg -i inputFileName.mp4 -bsf:v h264_mp4toannexb outputFileName.ts`
 
-[Concatenate .ts files]
+#Concatenate .ts files
     ffmpeg -i "concat:inputFile1.ts|inputFile2.ts|inputfile3.ts|...|inputFileN.ts" -c copy outputFileName.ts
 
-[Convert .ts to .mp4]
+#Convert .ts to .mp4
 // I found it easier to first concatenate all the separate .ts files together into one, large .ts file, then convert to .mp4.
     ffmpeg -i inputFileName.ts -c copy -bsf:v h264_mp4toannexb outputFileName.mp4
