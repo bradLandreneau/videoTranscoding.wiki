@@ -21,7 +21,7 @@ This results in a lossless conversion. Note that the file size will be larger th
     ffmpeg -i inputFileName.mp4 -bsf:v h264_mp4toannexb outputFileName.ts
 
 ##Concatenate .ts files
-    ffmpeg -i "concat:inputFile1.ts|inputFile2.ts|inputfile3.ts|...|inputFileN.ts" -c copy outputFileName.ts
+    ffmpeg -i "concat:inputFile1.ts|inputFile2.ts|inputfile3.ts|...|inputFile_N_.ts" -c copy outputFileName.ts
 
 ##Convert .ts to .mp4
 I found it easier to first concatenate all the separate .ts files together into one, large .ts file, then convert to .mp4.  
