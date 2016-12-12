@@ -16,7 +16,7 @@ Fontfile in different directory ex: fontfile=path/to/your/font: timeco....
     ffmpeg -i inputFileName -c:v h264_qsv -b:v 4000k -vf drawtext="fontfile=arial.ttf: timecode='11\:11\:09\:00': rate=29.97: text='HUB TS\:': fontsize=72:fontcolor='white':x=100: y=50: box=1: boxcolor=0x000000AA" outputFileName
 
 #Convert .mp4 to .ts
-This results in a lossless conversion. note that the file size will be larger than the .mp4 format.  
+This results in a lossless conversion. Note that the file size will be larger than the .mp4 format.  
     
     ffmpeg -i inputFileName.mp4 -bsf:v h264_mp4toannexb outputFileName.ts
 
