@@ -25,4 +25,5 @@ This results in a lossless conversion. Note that the file size will be larger th
 
 #Convert .ts to .mp4
 I found it easier to first concatenate all the separate .ts files together into one, large .ts file, then convert to .mp4.  
-     ffmpeg -i inputFileName.ts -c copy -bsf:v h264_mp4toannexb outputFileName.mp4
+     
+    ffmpeg -i inputFileName.ts -c copy -bsf:v h264_mp4toannexb outputFileName.mp4
