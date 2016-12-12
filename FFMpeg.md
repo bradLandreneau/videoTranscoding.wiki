@@ -14,7 +14,7 @@ FFMpeg
 
 // In the case where the extension type doesn't matter
 
-[Add timestamp to video]
+#Add timestamp to video
  
 Make sure that the fontfile is in the directory that you are running ffmpeg from!  I left this all on one line for easy copy/paste
 Fontfile in different directory ex: fontfile=path/to/your/font: timeco....
