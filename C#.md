@@ -1,0 +1,1 @@
+The C# files will likely contain some sub-process that executes another program. For example, the addBumper.cs file executes an ffmpeg command.  With this type of dependency, make sure that you add these programs to your %PATH for ease of use.   
