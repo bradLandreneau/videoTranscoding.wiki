@@ -27,3 +27,8 @@ This results in a lossless conversion. Note that the file size will be larger th
 I found it easier to first concatenate all the separate .ts files together into one, large .ts file, then convert to .mp4.  
      
     ffmpeg -i inputFileName.ts -c copy -bsf:v h264_mp4toannexb outputFileName.mp4
+
+##Convert .mts to .mp4, change resolution to 720p, and add DTS
+
+     ffmpeg.exe -i original6Min.MTS -c:v h264_qsv -s 1280x720 -vf drawtext="fontfile=arial.ttf: timecode='11\:11\:09\:00': rate=29.97: text='sample text\:': fontsize=72:fontcolor='white':x=100: y=50: box=1: boxcolor=0x000000AA" convertToMP4and720andDTS.mp4
+
