@@ -18,7 +18,7 @@ Fontfile in different directory ex: fontfile=path/to/your/font: timeco....
 ##Convert .mp4 to .ts
 This results in a lossless conversion. Note that the file size will be larger than the .mp4 format.  
     
-    ffmpeg -i inputFileName.mp4 -bsf:v h264_mp4toannexb outputFileName.ts
+    ffmpeg -i inputFileName.mp4 -c copy -bsf:v h264_mp4toannexb outputFileName.ts
 
 ##Concatenate .ts files
     ffmpeg -i "concat:inputFile1.ts|inputFile2.ts|inputfile3.ts|...|inputFileN.ts" -c copy outputFileName.ts
