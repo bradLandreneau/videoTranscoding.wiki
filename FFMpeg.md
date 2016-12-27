@@ -44,3 +44,9 @@ I found it easier to first concatenate all the separate .ts files together into 
 
      ffmpeg.exe -i original6Min.MTS -c:v h264_qsv -s 1280x720 -vf drawtext="fontfile=arial.ttf: timecode='11\:11\:09\:00': rate=29.97: text='sample text\:': fontsize=72:fontcolor='white':x=100: y=50: box=1: boxcolor=0x000000AA" convertToMP4and720andDTS.mp4
 
+##Segmenting Video into separate videos based on GOP start/end
+If you wish to separate a single, large video into smaller segments, use this command.  Note, that a GOP is typically no longer than 10 seconds, so if you have a very long video, you will get hundreds, if not thousands, of small segments.  This can be useful for parallel transcoding/processing.  
+   
+     ffmpeg.exe -i inputVideo -vcodec copy -acodec copy -f segment -copyts -muxdelay 0 -segment_list out.m3u8 out%d.ts
+
+The out.m3u8 is a manifest file that is created when you split the video into smaller .ts files.  The manifest is a text file and will contain information including the name of the .ts file and when said .ts file should be played.  The out%d.ts is the naming convention for each segmented .ts file that is created.  So, if you have hundreds of videos, it would be best to change out%d.ts to out%4d.ts.
