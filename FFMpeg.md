@@ -1,4 +1,4 @@
-For ease of use, add FFMpeg to your PATH! Note that there are a lot of different ways/options to run video through FFMpeg. The following commands work well for what I need.  More thorough options and commands can be found directly from FFMpeg.  
+For ease of use, add FFMpeg to your %PATH! Note that there are a lot of different ways/options to run video through FFMpeg. The following commands work well for what I need.  More thorough options and commands can be found directly from FFMpeg.  
 
 ##FFMpeg Options 
     -i      --> input video  
