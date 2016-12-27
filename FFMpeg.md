@@ -20,7 +20,7 @@ Make sure that the fontfile is in the directory that you are running ffmpeg from
     ffmpeg -i inputFileName -c:v h264_qsv -b:v 4000k -vf drawtext="fontfile=arial.ttf: timecode='11\:11\:09\:00': rate=29.97: text='sample text\:': fontsize=72:fontcolor='white':x=100: y=50: box=1: boxcolor=0x000000AA" outputFileName
 
 ##Convert .mp4 to .ts
-This results in a lossless conversion. Note that the file size will be larger than the .mp4 format.  
+This results in a lossless conversion. Note that the file size will be larger than the .mp4 format.  The -bsf:v option is paired with h264_mp4toannexb.  The h264_mp4toannexb option results in lossless conversion from .mp4 to .ts, and vice versa.  This option is used again when we convert from .ts back to .mp4.
     
     ffmpeg -i inputFileName.mp4 -c copy -bsf:v h264_mp4toannexb outputFileName.ts
 
