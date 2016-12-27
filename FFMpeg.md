@@ -23,6 +23,12 @@ This results in a lossless conversion. Note that the file size will be larger th
     ffmpeg -i inputFileName.mp4 -c copy -bsf:v h264_mp4toannexb outputFileName.ts
 
 ##Concatenate .ts files
+For concatenation, there are a few approaches.  The first thing you need to do is make sure that your video files are in a .ts container/format.  Then, you can either list each file you wish to concatenate in a text document, or you can build a string in your language of choice that looks like the following: 
+
+>"concat:inputFile1.ts|inputFile2.ts|inputfile3.ts|...|inputFileN.ts"
+
+The full FFMpeg command that I use for concatenation looks as follows: 
+
     ffmpeg -i "concat:inputFile1.ts|inputFile2.ts|inputfile3.ts|...|inputFileN.ts" -c copy outputFileName.ts
 
 ##Convert .ts to .mp4
