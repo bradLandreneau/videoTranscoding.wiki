@@ -7,6 +7,8 @@ For ease of use, add FFMpeg to your %PATH! Note that there are a lot of differen
     -c:v    --> choice of codec  
     -b:v    --> choice of bitrate  
     -vf     --> video filter (in the command below, we are drawing text on the screen)  
+    -bsf:v  --> bitsream filter used for lossless conversion from .mp4 to .ts and vice versa. 
+
 
 In the following examples, in the case where the extension type doesn't matter, no extension was provided to the input or output file names!
 
