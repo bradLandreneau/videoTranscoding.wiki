@@ -10,8 +10,8 @@ In the following examples, in the case where the extension type doesn't matter, 
 
 ##Add timestamp to video
  
-Make sure that the fontfile is in the directory that you are running ffmpeg from!  I left this all on one line for easy copy/paste.  
-Fontfile in different directory ex: fontfile=path/to/your/font: timeco....    
+Make sure that the fontfile is in the directory that you are running ffmpeg from!  If you do not want to have the fontfile in the same directory, put the path to the fontfile after "fontfile=".  ("fontfile=/Windows/Fonts/yourFontName)  I left this all on one line for easy copy/paste.  
+   
 
     ffmpeg -i inputFileName -c:v h264_qsv -b:v 4000k -vf drawtext="fontfile=arial.ttf: timecode='11\:11\:09\:00': rate=29.97: text='sample text\:': fontsize=72:fontcolor='white':x=100: y=50: box=1: boxcolor=0x000000AA" outputFileName
 
