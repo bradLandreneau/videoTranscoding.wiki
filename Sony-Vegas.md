@@ -20,7 +20,6 @@ Once you have your .cs.config file created, you can then create your script/libr
 
     namespace YourLibraryName
     {
-   
         public abstract class SharedEntryPoint
         {
             Vegas myVegas;
@@ -30,12 +29,14 @@ Once you have your .cs.config file created, you can then create your script/libr
                 myVegas = vegas;
             }
 
-            public void testBuild()
+            public void testMessage()
             {
-                MessageBox.Show("new build bro");
+                MessageBox.Show("Message from function in your library!");
             }
         }
     }
+
+Once you have created your library, build it and a DLL will be created inside your solutions bin directory.  Once you have built your DLL, you can copy your DLL, your .cs script, and your .cs.config file into the Vegas Script menu.  After this, your script should be able to run through Vegas!
 
 ###Hello World Vegas Script
 A Vegas script does not have a main function.  Instead, a public Class named EntryPoint is used.  A FromVegas method is then created that will contain method calls located in your DLL.  Your .cs Vegas script should look like this:
@@ -54,7 +55,8 @@ A Vegas script does not have a main function.  Instead, a public Class named Ent
             try
             {
                 base.FromVegas(myVegas);
-                //Your methods from .dll go here
+                
+                //Your methods from .dll go here, like the testMessage() method created in the library example above.
             }
             catch (Exception ex)
             {
