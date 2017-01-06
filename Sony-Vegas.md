@@ -4,7 +4,11 @@ First,  you create your script.  The script will be in C# and will use the Scrip
     
     C:\Program Files\VEGAS\Your Vegas Version\Script Menu
 
-In order to use the ScripPortal.dll, in Visual studio select Project --> Add Reference --> Browse, then navigate to the Script Menu and select the ScriptPortal.dll.  Once this is included, you can create your .cs script.  
+In order to use the ScripPortal.dll, in Visual studio select Project --> Add Reference --> Browse, then navigate to the Script Menu and select the ScriptPortal.dll.  Once this is included, you must create a config file for Vegas to recognize that you are utilizing a DLL.  This config file is in XML and is named YourScriptName.cs.config.  This config file should look like this:
+
+    <ScriptSettings>
+      <AssemblyReference resolver="local">YourLibraryName.dll</AssemblyReference>
+    </ScriptSettings>
 
 ###Hello World Vegas Script
 A Vegas script does not have a main function.  Instead, a public Class named EntryPoint is used.  A FromVegas method is then created that will contain method calls located in your DLL.  Your .cs Vegas script should look like this:
