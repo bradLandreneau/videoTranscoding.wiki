@@ -10,6 +10,33 @@ In order to use the ScripPortal.dll, in Visual studio select Project --> Add Ref
       <AssemblyReference resolver="local">YourLibraryName.dll</AssemblyReference>
     </ScriptSettings>
 
+Once you have your .cs.config file created, you can then create your script/library.  Your library will have to use the ScriptPortal.dll, so go ahead and add that reference.  You can also go ahead and setup your namespace for your library.  For the sake of simplicity, I typically name the library and the namespace the same thing.  Your library will look something like this: 
+  
+    using ScriptPortal.Vegas;
+    using Microsoft.Win32;
+    using System;
+    using System.IO;
+    using System.Linq;
+
+    namespace YourLibraryName
+    {
+   
+        public abstract class SharedEntryPoint
+        {
+            Vegas myVegas;
+        
+            public virtual void FromVegas(Vegas vegas)
+            {
+                myVegas = vegas;
+            }
+
+            public void testBuild()
+            {
+                MessageBox.Show("new build bro");
+            }
+        }
+    }
+
 ###Hello World Vegas Script
 A Vegas script does not have a main function.  Instead, a public Class named EntryPoint is used.  A FromVegas method is then created that will contain method calls located in your DLL.  Your .cs Vegas script should look like this:
 
